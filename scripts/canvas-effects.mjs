@@ -5,8 +5,6 @@ const START_DELAY = 400;
 const SHAKE_DURATION = 700;
 
 export function registerCanvasEffects(moduleId) {
-  if (game.release.generation !== 13) return;
-
   let video;
   let videoKey;
   let videoStart;

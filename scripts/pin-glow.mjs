@@ -61,8 +61,8 @@ export function registerPinGlow(moduleId) {
     const animation = config.animation;
     const state = {
       glow,
-      x: icon.x + iconSize / 2,
-      y: icon.y + iconSize / 2,
+      x: icon.x + iconSize / 2 - icon.pivot.x,
+      y: icon.y + iconSize / 2 - icon.pivot.y,
       size: iconSize * getPercent(config.size, SIZE) / 100,
       alpha: intensity / 100,
       type: animationType(animation?.type),

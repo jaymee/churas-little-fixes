@@ -1,6 +1,6 @@
 # Chura's Little Fixes
 
-Small quality-of-life fixes for Foundry VTT 13.
+Small quality-of-life fixes for Foundry VTT 13 and 14.
 
 ## Fixes
 
